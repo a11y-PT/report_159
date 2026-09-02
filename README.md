@@ -5,8 +5,8 @@ uri: "https://www.cm-meda.pt/"   # Entre as aspas escreve o domínio do website
 a11y_statement: "https://www.cm-meda.pt/acessibilidade/" # Entre as aspas escreve o URL da Declaração de Acessibilidade do website
 owner: "CM de Mêda"         # Entre as aspas escrever o nome do owner do website
 seal: "Bronze"                          # Entre as aspas escreve Bronze, Prata ou Ouro
-validity: "dd/mm/aaaa a dd/mm/aaaa" # Entre as aspas escreve data de início e data de fim no formato 31/12/1999 a 31/12/2000
-status: "A aguardar correções da entidade" # Entre as aspas escreve uma das seguintes opções: "Auditoria a decorrer", "A aguardar correções da entidade", "Concluído" 
+validity: "02/09/2026 a 02/09/2027" # Entre as aspas escreve data de início e data de fim no formato 31/12/1999 a 31/12/2000
+status: "Concluído" # Entre as aspas escreve uma das seguintes opções: "Auditoria a decorrer", "A aguardar correções da entidade", "Concluído" 
 ---
 
 # Relatório de auditoria
@@ -29,6 +29,7 @@ Consulte aqui a última atualização: [Relatório {{ page.website }}](report.ht
 <details>
   <summary>Histórico de atualizações</summary>
   <ul aria-label="lista de relatórios já efetuados">
+    <li><a href="02092026_report.html">(02/09/2026). Relatório do {{ page.website }}</a></li>
     <li><a href="07082026_report.html">(07/08/2026). Relatório {{ page.website }}</a></li>
   </ul>
 </details>
